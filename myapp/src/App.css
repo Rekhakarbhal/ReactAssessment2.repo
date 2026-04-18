@@ -1,0 +1,63 @@
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* .buttons {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background-color: lightgray;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: gray;
+  color: white;
+} */
+
+.active {
+  background-color: blue;
+  color: white;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  width: 200px;
+  border: 1px solid #ddd;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px gray;
+}
+h1 {
+  background-color: gray;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+.btn {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
